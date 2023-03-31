@@ -1,0 +1,1 @@
+Welcome to the cobalt wiki! Here you can find everything you need to know about the cobalt language.
