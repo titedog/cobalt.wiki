@@ -6,4 +6,5 @@ Mathematical operations in Cobalt are very simple. The syntax for one of these m
 | Subtraction | `myvar - 4` |
 | Multiplication | `myvar x 3` |
 | Division | `myvar / 7` |
+
 Please note that the variable `myvar` has an unknown initial value, and is used as a placeholder.
