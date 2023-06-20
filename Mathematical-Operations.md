@@ -8,3 +8,5 @@ Mathematical operations in Cobalt are very simple. The syntax for one of these m
 | Division | `myvar / 7` |
 
 Please note that the variable `myvar` has an unknown initial value, as it is used as a placeholder.
+
+You must use the letter `x` as opposed to the multiplication sign (`*`) due to the limitations of batch as a language.
